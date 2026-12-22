@@ -1,5 +1,5 @@
 # ! ! ! READ ME ! ! !
-***`Official IK Wonder.VR™ Rig - Created By 0atlas001yt`***
+***`Official IK Wonder. VR™ Rig - Created By 0atlas001yt`***
 
 -----------
 # Rules below.
