@@ -37,10 +37,16 @@ Hope you enjoy this rig! :)
 
 ## Download
 | Link  ⬇️                                                                                        |
- -----------------------------------------------------------------------------------------------  |
-| Put Link here            |
+ -----------------------------------------------------------------------------------------------   |
+| https://github.com/0atlas001yt/Wonder.-VR-Open-Source-Playermodel/releases/tag/v1.0              |
 
-# ~ Preview! ⬇️ ~
+# ~ Preview Image & Renders! ⬇️ ~
+
+<img width="1582" height="958" alt="Screenshot_1" src="https://github.com/user-attachments/assets/ad111828-0c08-4b49-9b84-24b25ce77ae7" />
+
+<img width="1920" height="1080" alt="AFTER" src="https://github.com/user-attachments/assets/e7c481a8-4487-4a76-840f-c2f9c781acdd" />
+
+<img width="1080" height="1080" alt="AFTER 2" src="https://github.com/user-attachments/assets/47c317a0-04eb-400d-ac80-1a0b42621609" />
 
 
 ====
