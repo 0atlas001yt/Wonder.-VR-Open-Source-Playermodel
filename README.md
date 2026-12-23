@@ -1,5 +1,9 @@
 # ! ! ! READ ME ! ! !
-***`Official IK Wonder. VR™ Rig - Created By 0atlas001yt`***
+***`Official IK Wonder. VR™ Rig - Created By 0atlas001yt`***'
+
+## Logo ⬇️  
+| -----------------------------------------------------------------------------------------------   |
+<img width="1080" height="1080" alt="Final_Logo" src="https://github.com/user-attachments/assets/2e7e1b89-3c32-47d6-9308-280b7d64f9c0" />
 
 -----------
 # Rules below.
@@ -45,10 +49,6 @@ Hope you enjoy this rig! :)
 <img width="1582" height="958" alt="Screenshot_1" src="https://github.com/user-attachments/assets/ad111828-0c08-4b49-9b84-24b25ce77ae7" />
 
 <img width="1920" height="1080" alt="AFTER" src="https://github.com/user-attachments/assets/e7c481a8-4487-4a76-840f-c2f9c781acdd" />
-
-## Logo ⬇️  
-| -----------------------------------------------------------------------------------------------   |
-<img width="1080" height="1080" alt="AFTER 2" src="https://github.com/user-attachments/assets/6f695a8f-8135-4aca-b882-0f9181b2960b" />
 
 ====
 
