@@ -14,14 +14,14 @@ Under commercial use licenses from the Wonder VR™ team, you are not allowed to
 - You must credit the Wonder. VR™ Team and 0atlas001yt for the usage of this model in anything.
 
 ***I may revoke your permission of using this model if either of these set rules are broken.***
-***If anymore problems occur past this, I, 0atlas001yt, may have the ShiftWorks team involved.***
+***If anymore problems occur past this, I, 0atlas001yt, may have the Wonder. VR™ team involved.***
 
 =====
 # Legal 📜
 
 #### Credits
 - Created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
-- All credit for the original created model goes to the ShiftWorks team.
+- All credit for the original created model goes to the Wonder. VR™ team.
 - Owners - TAPOR.
 
 #### License 
