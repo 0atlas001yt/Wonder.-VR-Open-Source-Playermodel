@@ -49,6 +49,9 @@ Hope you enjoy this rig! :)
 
 <img width="1920" height="1080" alt="AFTER" src="https://github.com/user-attachments/assets/e7c481a8-4487-4a76-840f-c2f9c781acdd" />
 
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/959612c7-0be4-4f9b-b87b-680c61d43732" />
+
+***`__REMEMBER:__ DO NOT CLAIM MY WORK OR THE CHRONICLE STUDIOS LLC TEAM WORKS AS YOURS`***
 ====
 
 # Donate to $Davinn090 on [Cashapp to Support!](https://cash.app/$Davinn090) 💝
