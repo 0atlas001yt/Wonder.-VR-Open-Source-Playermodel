@@ -5,33 +5,33 @@
 # Rules below.
 
 You may use this RIG in video's, stream's, animations, images. (Including monetized)
-Under commercial use licenses from the Chronicle Studios LLC team, you are not allowed to use this in your own games, or for commercial use.
+Under commercial use licenses from the Chronicle Studios team, you are not allowed to use this in your own games, or for commercial use.
 - You may edit the rig for your own use.
 - You may not sell, reupload, or sell this rig and model.
 - Do not claim this RIG or MODEL as your own work.
 - You may not use it for sexualized, hateful, or harassing content.
 - You may not use it for A.I training, A.I creation, or NFT's.
-- You must credit the Chronicle Studios LLC Team and 0atlas001yt for the usage of this model in anything.
+- You must credit the Chronicle Studios Team and 0atlas001yt for the usage of this model in anything.
 
 ***I may revoke your permission of using this model if either of these set rules are broken.***
-***If anymore problems occur past this, I, 0atlas001yt, may have the Chronicle Studios LLC team involved.***
+***If anymore problems occur past this, I, 0atlas001yt, may have the Chronicle Studios team involved.***
 
 =====
 # Legal 📜
 
 #### Credits
 - Created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
-- All credit for the original created model goes to the WChronicle Studios LLC team.
+- All credit for the original created model goes to the WChronicle Studios team.
 - Owners - TAPOR.
 
 #### License 
-This project is licensed under the MIT License by the Chronicle Studios LLC Team – see the [LICENSE](https://github.com/0atlas001yt/Wonder.-VR-Open-Source-Playermodel/blob/main/LICENSE) file for details. 
+This project is licensed under the MIT License by the Chronicle Studios Team – see the [LICENSE](https://github.com/0atlas001yt/Wonder.-VR-Open-Source-Playermodel/blob/main/LICENSE) file for details. 
 
 #### Notice.
 
->(From the Chronicle Studios LLC Team) - This model may not be sold or re-used in "fan-games". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
+>(From the Chronicle Studios Team) - This model may not be sold or re-used in "fan-games". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
 
->(From the Chronicle Studios LLC Team) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
+>(From the Chronicle Studios Team) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
 
 Hope you enjoy this rig! :)
 
