@@ -10,9 +10,9 @@
 Click it, and select pose mode with the armature still selected.
 <img width="339" height="109" alt="image" src="https://github.com/user-attachments/assets/c90fc156-9c73-4901-aeb1-f474df47902d" />
 
-====
-3. You will be set into pose mode, click on any of the bones, and use **R** to rotate each selected bone.
-====
+
+| 3. You will be set into pose mode, click on any of the bones, and use **R** to rotate each selected bone. |
+
 
 4. To get lighting + a camera, go back up to the top left, and click >>> ***`Pose Mode`***
 And select back to Object mode.
