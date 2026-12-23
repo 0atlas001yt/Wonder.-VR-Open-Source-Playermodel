@@ -21,17 +21,17 @@ Under commercial use licenses from the Chronicle Studios team, you are not allow
 
 #### Credits
 - Created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
-- All credit for the original created model goes to the Chronicle Studios team.
+- All credit for the original created model goes to the Chronicle Studios LLC team.
 - Owners - TAPOR.
 
 #### License 
-This project is licensed under the MIT License by the Chronicle Studios Team – see the [LICENSE](https://github.com/0atlas001yt/Wonder.-VR-Open-Source-Playermodel/blob/main/LICENSE) file for details. 
+This project is licensed under the MIT License by the Chronicle Studios LLC Team – see the [LICENSE](https://github.com/0atlas001yt/Wonder.-VR-Open-Source-Playermodel/blob/main/LICENSE) file for details. 
 
 #### Notice.
 
->(From the Chronicle Studios Team) - This model may not be sold or re-used in "fan-games". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
+>(From the Chronicle Studios LLC Team) - This model may not be sold or re-used in "fan-games". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
 
->(From the Chronicle Studios Team) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
+>(From the Chronicle Studios LLC Team) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
 
 Hope you enjoy this rig! :)
 
