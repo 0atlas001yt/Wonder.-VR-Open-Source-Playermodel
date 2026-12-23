@@ -58,7 +58,7 @@ go to **Scripting** at the very top of the screen ⬇️
 
 7. After the script has ran, head back over to the **Layout** section in Blender.
 - Click N to open the *side panel* view.
->>> **At the bottom should be a tab called ""__**Suit**__"" If the script was ran properly.
+---- **At the bottom should be a tab called ""__**Suit**__"" If the script was ran properly.
 <img width="56" height="60" alt="image" src="https://github.com/user-attachments/assets/1c8d077b-bb38-40b2-b8f9-f9389cc4e896" />
 
 
