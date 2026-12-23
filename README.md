@@ -27,10 +27,10 @@ Under commercial use licenses from the Chronicle Studios team, you are not allow
 - All credit for the original created model goes to the Chronicle Studios LLC team.
 - Owners - TAPOR.
 
-#### License 
+### License 
 This project is licensed under the MIT License by the Chronicle Studios LLC Team – see the [LICENSE](https://github.com/0atlas001yt/Wonder.-VR-Open-Source-Playermodel/blob/main/LICENSE) file for details. 
 
-#### Notice.
+### Notice.
 
 >(From the Chronicle Studios LLC Team) - This model may not be sold or re-used in "fan-games". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
 
