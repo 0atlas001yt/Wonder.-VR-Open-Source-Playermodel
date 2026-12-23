@@ -21,7 +21,7 @@ Under commercial use licenses from the Chronicle Studios team, you are not allow
 
 #### Credits
 - Created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
-- All credit for the original created model goes to the WChronicle Studios team.
+- All credit for the original created model goes to the Chronicle Studios team.
 - Owners - TAPOR.
 
 #### License 
