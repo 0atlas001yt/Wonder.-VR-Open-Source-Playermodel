@@ -46,6 +46,8 @@ Hope you enjoy this rig! :)
 
 <img width="1920" height="1080" alt="AFTER" src="https://github.com/user-attachments/assets/e7c481a8-4487-4a76-840f-c2f9c781acdd" />
 
+## Logo ⬇️  
+| -----------------------------------------------------------------------------------------------   |
 <img width="1080" height="1080" alt="AFTER 2" src="https://github.com/user-attachments/assets/47c317a0-04eb-400d-ac80-1a0b42621609" />
 
 
