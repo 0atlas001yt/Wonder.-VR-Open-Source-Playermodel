@@ -52,6 +52,10 @@ go to **Scripting** at the very top of the screen ⬇️
 <img width="207" height="88" alt="image" src="https://github.com/user-attachments/assets/9320bbd2-a3b8-41fb-9b26-802251bfc99c" />
 
 
+5/5. The script file should look like this in Blender.
+<img width="146" height="146" alt="image" src="https://github.com/user-attachments/assets/369fdc54-eb12-40c7-8407-28c454b6cb2d" />
+
+
 6. After importing the script into the Scripting scene of Blender, click the ""__*Run*__"" button at the top.
 <img width="275" height="103" alt="image" src="https://github.com/user-attachments/assets/f86a56f6-1aa1-43aa-860b-b0479837b5ef" />
 
