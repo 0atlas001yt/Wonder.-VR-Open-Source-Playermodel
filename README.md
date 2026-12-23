@@ -3,7 +3,7 @@
 
 ## Logo ⬇️  
 | -----------------------------------------------------------------------------------------------   |
-<img width="1080" height="1080" alt="Final_Logo" src="https://github.com/user-attachments/assets/2e7e1b89-3c32-47d6-9308-280b7d64f9c0" />
+<img width="540" height="540" alt="image" src="https://github.com/user-attachments/assets/743bfd82-51db-4639-9324-c605db882581" />
 
 -----------
 # Rules below.
